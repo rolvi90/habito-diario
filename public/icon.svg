@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Background circle warm terracotta -->
+  <rect width="512" height="512" rx="110" fill="#7B3A1C"/>
+
+  <!-- Soft inner glow -->
+  <circle cx="256" cy="220" r="200" fill="#9C4D2A" opacity="0.5"/>
+
+  <!-- Sun rays -->
+  <g stroke="#F5EDE0" stroke-width="14" stroke-linecap="round" opacity="0.7">
+    <line x1="256" y1="68" x2="256" y2="40"/>
+    <line x1="333" y1="92" x2="350" y2="70"/>
+    <line x1="380" y1="160" x2="406" y2="150"/>
+    <line x1="380" y1="240" x2="410" y2="240"/>
+    <line x1="178" y1="92" x2="162" y2="70"/>
+    <line x1="132" y1="160" x2="106" y2="150"/>
+    <line x1="132" y1="240" x2="102" y2="240"/>
+  </g>
+
+  <!-- Sun circle -->
+  <circle cx="256" cy="210" r="88" fill="#F5EDE0" opacity="0.15"/>
+  <circle cx="256" cy="210" r="72" fill="#F5EDE0" opacity="0.95"/>
+
+  <!-- Checkmark inside sun -->
+  <polyline points="218,210 244,236 298,178" fill="none" stroke="#7B3A1C" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Small dots / habit track at bottom -->
+  <g fill="#F5EDE0">
+    <circle cx="160" cy="350" r="18" opacity="0.9"/>
+    <circle cx="214" cy="350" r="18" opacity="0.9"/>
+    <circle cx="268" cy="350" r="18" opacity="0.9"/>
+    <circle cx="322" cy="350" r="18" opacity="0.4"/>
+    <circle cx="376" cy="350" r="18" opacity="0.4"/>
+  </g>
+
+  <!-- Label -->
+  <text x="256" y="430" text-anchor="middle" font-family="Georgia, serif" font-size="52" font-weight="bold" fill="#F5EDE0" opacity="0.95" letter-spacing="2">HÁBITO</text>
+  <text x="256" y="475" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#F5EDE0" opacity="0.65" letter-spacing="4">DIARIO</text>
+</svg>
